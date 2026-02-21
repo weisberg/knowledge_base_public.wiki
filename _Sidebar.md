@@ -14,6 +14,7 @@
     *   [Regulated Finance](01.-Experimentation-in-Regulated-Finance)
 *   [Anthropic Engineering KB](Anthropic-Engineering-Knowledge-Base)
 *   **[Claude Code: Exhaustive Guide](The-Claude-Code-Architecture-and-Ecosystem-Exhaustive-Technical-Guide)**
+*   **[Vibe Analytics](Vibe-Analytics)**
 
 ---
 
