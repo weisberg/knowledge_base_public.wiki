@@ -6,7 +6,7 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ## ⭐ Featured Resources
 
-### [Experimentation Notebook: The Definitive Knowledge Base for Modern Experimentation](Experimentation-Notebook)
+### [Project Experiment: The Definitive Knowledge Base for Modern Experimentation](Experimentation-Notebook)
 
 **A comprehensive, 25-lecture knowledge base on experimentation methodology, statistical techniques, and organizational implementation.** This collection synthesizes academic research, industry best practices, and real-world case studies from Netflix, Airbnb, Spotify, Microsoft, Amazon, and Vanguard. Each lecture provides rigorous statistical foundations and practical implementation guidance for analytics professionals, data scientists, and business stakeholders.
 
