@@ -1,0 +1,52 @@
+### [🏠 Home](Home)
+
+---
+
+### 🤖 Agentic Systems
+*   [Agents Companion v2](Agents_Companion_v2-(3).pdf.md)
+*   [Agile Coordination](Agile-AI-Agent-Coordination.md)
+*   [AI Agents (2025–2030)](AI-Agents-in-Work-and-Life-(2025–2030)-–-A-Decision-Ready-Analysis.pdf.md)
+*   [Google's AI Ecosystem](Google's-AI-Agent-Ecosystem.pdf.md)
+*   [Agents vs Agentic AI](Infographic:-AI-Agents-vs.-Agentic-AI.pdf.md)
+*   [McKinsey: What is an Agent?](McKinsey---What-is-an-AI-Agent.pdf.md)
+*   [OpenAI: Building Agents](OpenAI---A-Practical-Guide-to-Building-Agents.pdf.md)
+*   [OpenAI Swarm Guide](OpenAI-Swarm_-Comprehensive-Guide.md)
+*   [Ascendance of Agentic AI](The-Ascendance-of-Agentic-AI.pdf.md)
+*   [System Prompts Handbook](The-Architect's-Handbook-for-AI-Agent-System-Prompts-A-Definitive-XML-Based-Framework.md)
+
+### 🏢 AI in Enterprise
+*   [AI-Enabled Hardware](AI-Enabled-Hardware_-Mapping-the-Path-to-the-Next.pdf.md)
+*   [B2B Sales Tech & AI](five-ways-b2b-sales-leaders-can-win-with-tech-and-ai_final.pdf.md)
+*   [OpenAI: AI in Enterprise](OpenAI---AI-in-the-Enterprise.pdf.md)
+*   [Scaling AI Use Cases](OpenAI---Identifying-and-Scaling-AI-Use-Cases.pdf.md)
+*   [Human-Centered AI](the-case-for-human-centered-ai_final.pdf.md)
+*   [AI & Productivity](the-human-side-of-generative-ai-creating-a-path-to-productivity.pdf.md)
+*   [B2B Growth via Gen AI](unlocking-profitable-b2b-growth-through-gen-ai.pdf.md)
+
+### 📈 Competitive Intel
+*   [42signals Synthesis](42signals-E-Commerce-Intelligence-Knowledge-Base-2024-2025-Synthesis.md)
+*   [CI in U.S. E-Commerce](Competitive-Intelligence-in-U.S.-E-Commerce_-Amazon-Focus.pdf.md)
+*   [CI: Amazon Arena](Competitive-Intelligence-in-the-E-commerce and Amazon-Arena_-Current-State-and-Future-Horizons.md)
+*   [Premium Brands on Amazon](Premium-Consumer-Brand-Performance-on-Amazon-(U.S.-Market,-2025).md)
+*   [Retail Media](Retail_media.md)
+
+### 🧠 Marketing & Behavioral
+*   [Rory Sutherland: Psycho-Logic](Rory-Sutherland's-Psycho-Logic-Alchemy-of-Value-and-Preception.md)
+*   [Anecdotes 01-04](rory_sutherland_anecdotes_01.md)
+*   [Marketing for Growth](Youtube-Rory-Sutherland-on-why-marketing-is-the-answer-to-economic-growth.md)
+*   [This Is Marketing](This-Is-Marketing.md)
+
+### 🛠 Tech & Guides
+*   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
+*   [Prompt Engineering Guide](Google---Prompt-Engineering-Guide.pdf.md)
+*   [LangGraph & LangChain](LangGraph-and-LangChain-in-Python-(May-2025-Edition).pdf.md)
+*   [Notion Mastery](Notion-for-Advanced-Users_-Mastering-New-Features,-AI,-and-Monetization-in-2024-2025.md)
+*   [Web Tech Overview](Web-Technology-Overview.md)
+
+### 🏦 Finance & Vanguard
+*   [Vanguard 529 Roadmap](The-Vanguard-529-College-Savings-Plan-(Nevada)-A-Strategic-Market-Audit-and-Revitalization-Roadmap.md)
+*   [VG529 Recommendations](In-Depth-Analysis-and-Strategic-Recommendations-for-The-Vanguard-529-College-Savings-Plan.md)
+*   [Pro Analysis: VG529](Pro-Analysis-of-VG529-Plan.md)
+
+---
+*Sorted by Topic*
