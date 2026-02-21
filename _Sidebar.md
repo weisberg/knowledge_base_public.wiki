@@ -15,6 +15,8 @@
 *   [Anthropic Engineering KB](Anthropic-Engineering-Knowledge-Base)
 *   **[Claude Code: Exhaustive Guide](The-Claude-Code-Architecture-and-Ecosystem-Exhaustive-Technical-Guide)**
 *   **[Vibe Analytics](Vibe-Analytics)**
+    *   [HFIS Practical Guide](Vibe-Analytics-HFIS-Practical-Guide)
+    *   [HFIS Technical Deep Dive](Vibe-Analytics-High-Fidelity-Intent-Specifications)
 
 ---
 
