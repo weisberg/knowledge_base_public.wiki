@@ -68,6 +68,18 @@ The operational companion — actionable templates for the six most common marke
 
 ---
 
+## Agile Agentic Analytics: Scrum for AI Agent Teams
+
+### [Agile Agentic Analytics: Scrum for Mixed Human-AI Teams](Vibe-Analytics-Agile-Agentic-Analytics)
+
+The operational framework for managing analytics delivery when AI agents execute a material share of implementation and verification work. Covers Scrum adaptations for agentic workflows: role responsibilities, agent-aware story templates, Sprint cadence optimization, Definition of Done as automated gates, CI/CD verification patterns, governance guardrails, and metrics for mixed human-AI delivery.
+
+**Core frameworks:** Agent-human interaction flows, tiered autonomy models, retro-driven hardening, evidence-first Sprint Reviews, AGENTS.md/CLAUDE.md as living artifacts
+
+**Target audience:** Scrum Masters, Product Owners, analytics team leads implementing AI-assisted workflows
+
+---
+
 ## Implementation and Future Vision
 
 ### [Implementation Roadmap for Marketing Analytics Teams](Vibe-Analytics-Implementation-Roadmap)
@@ -116,6 +128,7 @@ A vision for 2028 where autonomous AI systems manage themselves under high-level
 - **An analytics leader** → Jump to Principle 3 (Domain Translator) and Implementation Roadmap
 - **Planning AI adoption** → Review Principle 5 (Strategy Not Bought) and Risks & Mitigation
 - **Writing specifications today** → Start with the HFIS Practical Guide (templates and implementation)
+- **Managing Scrum/Agile teams** → Study Agile Agentic Analytics (Scrum for AI agent teams)
 - **Building production systems** → Study the HFIS Technical Deep Dive (architecture and governance)
 - **Technically focused** → Dive into Principle 4 (Orchestration) and Future Vision
 

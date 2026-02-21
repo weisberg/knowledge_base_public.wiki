@@ -96,6 +96,7 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ### 📊 Marketing Analytics & Data Science
 *   [Vibe Analytics: The Future of Data-Driven Decision Making](Vibe-Analytics)
+    *   [Agile Agentic Analytics: Scrum for AI Agent Teams](Vibe-Analytics-Agile-Agentic-Analytics)
     *   [HFIS Practical Guide: Templates and Implementation](Vibe-Analytics-HFIS-Practical-Guide)
     *   [HFIS Technical Deep Dive: Architecture and Governance](Vibe-Analytics-High-Fidelity-Intent-Specifications)
 *   [Email Marketing Holdout Attribution Innovations](Email-Marketing-Holdout-Attribution-Innovations.md)
