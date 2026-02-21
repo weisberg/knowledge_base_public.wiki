@@ -6,6 +6,8 @@
 *   [Agents Companion v2](Agents_Companion_v2-(3).pdf.md)
 *   [Agile Coordination](Agile-AI-Agent-Coordination.md)
 *   [AI Agents (2025–2030)](AI-Agents-in-Work-and-Life-(2025–2030)-–-A-Decision-Ready-Analysis.pdf.md)
+*   [Anthropic: Multi-Agent Research](Anthropic---How-We-Built-Our-Multi-Agent-Research-System.md)
+*   [Efficient Agents (Cost Reduction)](Efficient-Agents---Building-Effective-Agents-While-Reducing-Cost.md)
 *   [Google's AI Ecosystem](Google's-AI-Agent-Ecosystem.pdf.md)
 *   [Agents vs Agentic AI](Infographic:-AI-Agents-vs.-Agentic-AI.pdf.md)
 *   [McKinsey: What is an Agent?](McKinsey---What-is-an-AI-Agent.pdf.md)

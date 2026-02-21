@@ -10,6 +10,8 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 *   [Agents Companion v2](Agents_Companion_v2-(3).pdf.md)
 *   [Agile AI Agent Coordination](Agile-AI-Agent-Coordination.md)
 *   [AI Agents in Work and Life (2025–2030) – A Decision-Ready Analysis](AI-Agents-in-Work-and-Life-(2025–2030)-–-A-Decision-Ready-Analysis.pdf.md)
+*   [Anthropic - How We Built Our Multi-Agent Research System](Anthropic---How-We-Built-Our-Multi-Agent-Research-System.md)
+*   [Efficient Agents: Building Effective Agents While Reducing Cost](Efficient-Agents---Building-Effective-Agents-While-Reducing-Cost.md)
 *   [Google's AI Agent Ecosystem](Google's-AI-Agent-Ecosystem.pdf.md)
 *   [Infographic: AI Agents vs. Agentic AI](Infographic:-AI-Agents-vs.-Agentic-AI.pdf.md)
 *   [McKinsey - What is an AI Agent](McKinsey---What-is-an-AI-Agent.pdf.md)
@@ -91,6 +93,10 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ### Anthropic
 *   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
+*   [How We Built Our Multi-Agent Research System](Anthropic---How-We-Built-Our-Multi-Agent-Research-System.md)
+
+### OPPO AI Agent Team
+*   [Efficient Agents: Building Effective Agents While Reducing Cost](Efficient-Agents---Building-Effective-Agents-While-Reducing-Cost.md)
 
 ### Seth Godin
 *   [This Is Marketing](This-Is-Marketing.md)
