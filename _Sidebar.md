@@ -3,7 +3,15 @@
 ---
 
 ### ⭐ Featured
-*   [Project Experiment](Project-Experiment)
+*   **[Project Experiment](Project-Experiment)**
+    *   [Holdouts → Experiments](21.-From-Holdouts-to-Experimentation)
+    *   [When Is Experiment Done?](02.-When-Is-an-Experiment-Done)
+    *   [Operating Model](14.-Building-an-Experimentation-Operating-Model)
+    *   [Variance Reduction (CUPED)](06.-Variance-Reduction-Techniques-CUPED-CUPAC-and-Beyond)
+    *   [Role of Null Results](03.-The-Role-of-Null-Results)
+    *   [Email: Post-Apple MPP](08.-Email-Experimentation-in-the-Post-Apple-Mail-Privacy-Era)
+    *   [Debunking 30-Day Myth](25.-Debunking-the-30-Day-Myth)
+    *   [Regulated Finance](01.-Experimentation-in-Regulated-Finance)
 *   [Anthropic Engineering KB](Anthropic-Engineering-Knowledge-Base)
 
 ---
