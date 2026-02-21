@@ -49,6 +49,7 @@
 
 ### 📊 Marketing Analytics
 *   [Email Attribution Innovations](Email-Marketing-Holdout-Attribution-Innovations.md)
+*   [Science of Email Experimentation](The-science-of-email-marketing-experimentation.md)
 
 ### 🛠 Tech & Guides
 *   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
