@@ -81,7 +81,7 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ### 🧪 Experimentation Notebook
 
-* [Experimentation Notebook](Experimentation%20Notebook/Experimentation%20Notebook.md)
+* [Experimentation Notebook](Experimentation-Notebook.md)
 
 
 ## 👤 Browse by Author / Source
