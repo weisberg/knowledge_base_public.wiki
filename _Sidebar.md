@@ -41,11 +41,19 @@
 ### 🧘 Psychology & Mental Health
 *   [50 Ways to Untwist Your Thinking](50-Ways-to-Untwist-Your-Thinking.md)
 
+### 📊 Marketing Analytics
+*   [Email Attribution Innovations](Email-Marketing-Holdout-Attribution-Innovations.md)
+
 ### 🛠 Tech & Guides
 *   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
+*   [Text-to-SQL RAG Patterns](Architectural-Patterns-and-Tooling-for-Metadata-Driven-Text-to-SQL-RAG-Systems.md)
+*   [Streamlit Chatbot Guide](Building-Streamlit-Chatbot-with-Copilot.md)
+*   [NL-to-SQL Development](Development-Guide-for-a-Grounded-Natural-Language-to-SQL-Python-Tool-Using-LangChain-and-GitHub-Copi.md)
 *   [Prompt Engineering Guide](Google---Prompt-Engineering-Guide.pdf.md)
 *   [LangGraph & LangChain](LangGraph-and-LangChain-in-Python-(May-2025-Edition).pdf.md)
 *   [Notion Mastery](Notion-for-Advanced-Users_-Mastering-New-Features,-AI,-and-Monetization-in-2024-2025.md)
+*   [Deep Research in Claude Code](Recreating-Deep-Research-in-Claude-Code.md)
+*   [Recursive Deep Research](Recursive_Deep_Research.md)
 *   [Web Tech Overview](Web-Technology-Overview.md)
 
 ### 🏦 Finance & Vanguard

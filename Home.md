@@ -38,6 +38,9 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 *   [Premium Consumer Brand Performance on Amazon (2025)](Premium-Consumer-Brand-Performance-on-Amazon-(U.S.-Market,-2025).md)
 *   [Retail Media Overview](Retail_media.md)
 
+### 📊 Marketing Analytics & Data Science
+*   [Email Marketing Holdout Attribution Innovations](Email-Marketing-Holdout-Attribution-Innovations.md)
+
 ### 🧠 Marketing & Behavioral Science
 *   [Rory Sutherland's Psycho-Logic Alchemy of Value and Perception](Rory-Sutherland's-Psycho-Logic-Alchemy-of-Value-and-Preception.md)
 *   [Rory Sutherland Anecdotes 01](rory_sutherland_anecdotes_01.md)
@@ -52,9 +55,14 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ### 🛠 Tech Guides & Best Practices
 *   [Anthropic - Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
+*   [Architectural Patterns for Text-to-SQL RAG Systems](Architectural-Patterns-and-Tooling-for-Metadata-Driven-Text-to-SQL-RAG-Systems.md)
+*   [Building Streamlit Chatbot with Copilot](Building-Streamlit-Chatbot-with-Copilot.md)
+*   [Development Guide for Natural-Language-to-SQL Python Tool](Development-Guide-for-a-Grounded-Natural-Language-to-SQL-Python-Tool-Using-LangChain-and-GitHub-Copi.md)
 *   [Google - Prompt Engineering Guide](Google---Prompt-Engineering-Guide.pdf.md)
 *   [LangGraph and LangChain in Python (May 2025)](LangGraph-and-LangChain-in-Python-(May-2025-Edition).pdf.md)
 *   [Notion for Advanced Users](Notion-for-Advanced-Users_-Mastering-New-Features,-AI,-and-Monetization-in-2024-2025.md)
+*   [Recreating Deep Research in Claude Code](Recreating-Deep-Research-in-Claude-Code.md)
+*   [Recursive Deep Research](Recursive_Deep_Research.md)
 *   [Web Technology Overview](Web-Technology-Overview.md)
 *   [Setting Up a Docker Server (Gemini)](Setting-Up-a-Docker-Server-(Gemini).md)
 
