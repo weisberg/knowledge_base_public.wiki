@@ -67,5 +67,10 @@
 *   [Report Writing](McKinsey-AI-Articles/McKinsey-Report-Writing-Process-Analysis_.md)
 *   [Economic Potential](McKinsey-AI-Articles/the-economic-potential-of-generative-ai-the-next-productivity-frontier.pdf.md)
 
+### 🧪 Experimentation Notebook
+
+* [Experimentation Notebook](Experimentation%20Notebook/Experimentation%20Notebook.md)
+
+
 ---
 *Sorted by Topic*
