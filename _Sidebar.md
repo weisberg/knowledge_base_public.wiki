@@ -48,5 +48,11 @@
 *   [VG529 Recommendations](In-Depth-Analysis-and-Strategic-Recommendations-for-The-Vanguard-529-College-Savings-Plan.md)
 *   [Pro Analysis: VG529](Pro-Analysis-of-VG529-Plan.md)
 
+### 📊 McKinsey AI
+*   [What is an Agent?](McKinsey-AI-Articles/McKinsey---What-is-an-AI-Agent.pdf.md)
+*   [McKinsey Mind](McKinsey-AI-Articles/The-AI-Augmented-McKinsey-Mind-Re-architecting-Strategic-Problem-Solving-with-LLMs-and-Agentic-Systems.md)
+*   [Report Writing](McKinsey-AI-Articles/McKinsey-Report-Writing-Process-Analysis_.md)
+*   [Economic Potential](McKinsey-AI-Articles/the-economic-potential-of-generative-ai-the-next-productivity-frontier.pdf.md)
+
 ---
 *Sorted by Topic*

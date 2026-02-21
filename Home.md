@@ -58,6 +58,12 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 *   [In-Depth Analysis and Strategic Recommendations for VG529](In-Depth-Analysis-and-Strategic-Recommendations-for-The-Vanguard-529-College-Savings-Plan.md)
 *   [Pro Analysis of VG529 Plan](Pro-Analysis-of-VG529-Plan.md)
 
+### 📊 McKinsey AI Articles
+*   [What is an AI Agent?](McKinsey-AI-Articles/McKinsey---What-is-an-AI-Agent.pdf.md)
+*   [The AI-Augmented McKinsey Mind](McKinsey-AI-Articles/The-AI-Augmented-McKinsey-Mind-Re-architecting-Strategic-Problem-Solving-with-LLMs-and-Agentic-Systems.md)
+*   [McKinsey Report Writing Process Analysis](McKinsey-AI-Articles/McKinsey-Report-Writing-Process-Analysis_.md)
+*   [The Economic Potential of Generative AI](McKinsey-AI-Articles/the-economic-potential-of-generative-ai-the-next-productivity-frontier.pdf.md)
+
 ---
 
 ## 👤 Browse by Author / Source
@@ -68,9 +74,10 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 *   [Marketing for Economic Growth](Youtube-Rory-Sutherland-on-why-marketing-is-the-answer-to-economic-growth.md)
 
 ### McKinsey & Company
-*   [What is an AI Agent?](McKinsey---What-is-an-AI-Agent.pdf.md)
-*   [The AI-Augmented McKinsey Mind](The-AI-Augmented-McKinsey-Mind-Re-architecting-Strategic-Problem-Solving-with-LLMs-and-Agentic-Systems.md)
-*   [Report Writing Process Analysis](McKinsey-Report-Writing-Process-Analysis_.md)
+*   [What is an AI Agent?](McKinsey-AI-Articles/McKinsey---What-is-an-AI-Agent.pdf.md)
+*   [The AI-Augmented McKinsey Mind](McKinsey-AI-Articles/The-AI-Augmented-McKinsey-Mind-Re-architecting-Strategic-Problem-Solving-with-LLMs-and-Agentic-Systems.md)
+*   [Report Writing Process Analysis](McKinsey-AI-Articles/McKinsey-Report-Writing-Process-Analysis_.md)
+*   [The Economic Potential of Generative AI](McKinsey-AI-Articles/the-economic-potential-of-generative-ai-the-next-productivity-frontier.pdf.md)
 
 ### OpenAI
 *   [A Practical Guide to Building Agents](OpenAI---A-Practical-Guide-to-Building-Agents.pdf.md)
