@@ -40,6 +40,26 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ---
 
+### [The Claude Code Architecture and Ecosystem: Exhaustive Technical Guide (2025–2026)](The-Claude-Code-Architecture-and-Ecosystem-Exhaustive-Technical-Guide)
+
+**The definitive technical deep-dive into Claude Code's autonomous development platform.** This exhaustive guide covers the complete evolution from Sonnet 4.5 to 4.6, Model Context Protocol (MCP), programmatic tool calling, Agent Teams architecture, and advanced orchestration patterns. Essential reading for developers, platform architects, and technical leaders implementing AI-powered development workflows.
+
+**Key topics covered:**
+- Timeline of innovations: Sonnet 4.5 → Opus 4.5 → Sonnet 4.6 (Feb 2026)
+- Autonomous orchestration: Skills, Sub-Agents, and Agent Teams
+- Claude Cowork desktop automation and browser integration
+- Model Context Protocol (MCP) deep dive and tool discovery
+- Programmatic Tool Calling (PTC) and sandboxed execution
+- State management: Checkpointing, worktrees, and rewind mechanics
+- Context compaction algorithms and session memory
+- Peer-to-peer mesh architecture for multi-agent coordination
+- Event hooks, SDK extensibility, and CI/CD integration
+
+**Part I:** Strategic guide for technical leaders and LLM experts
+**Part II:** Deep architectural specification for developers
+
+---
+
 ## 📂 Browse by Topic
 
 ### 🤖 Agentic Systems & AI Agents
@@ -90,6 +110,7 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 *   [50 Ways to Untwist Your Thinking](50-Ways-to-Untwist-Your-Thinking.md)
 
 ### 🛠 Tech Guides & Best Practices
+*   [Claude Code Architecture & Ecosystem (Exhaustive Guide)](The-Claude-Code-Architecture-and-Ecosystem-Exhaustive-Technical-Guide)
 *   [Anthropic - Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
 *   [Architectural Patterns for Text-to-SQL RAG Systems](Architectural-Patterns-and-Tooling-for-Metadata-Driven-Text-to-SQL-RAG-Systems.md)
 *   [Building Streamlit Chatbot with Copilot](Building-Streamlit-Chatbot-with-Copilot.md)
@@ -140,6 +161,7 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ### Anthropic
 *   [⭐ Anthropic Engineering Knowledge Base: The Definitive Reference](Anthropic-Engineering-Knowledge-Base)
+*   [⭐ Claude Code Architecture & Ecosystem: Exhaustive Technical Guide](The-Claude-Code-Architecture-and-Ecosystem-Exhaustive-Technical-Guide)
 *   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
 *   [How We Built Our Multi-Agent Research System](Anthropic---How-We-Built-Our-Multi-Agent-Research-System.md)
 

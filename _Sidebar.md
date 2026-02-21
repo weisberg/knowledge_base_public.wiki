@@ -13,6 +13,7 @@
     *   [Debunking 30-Day Myth](25.-Debunking-the-30-Day-Myth)
     *   [Regulated Finance](01.-Experimentation-in-Regulated-Finance)
 *   [Anthropic Engineering KB](Anthropic-Engineering-Knowledge-Base)
+*   **[Claude Code: Exhaustive Guide](The-Claude-Code-Architecture-and-Ecosystem-Exhaustive-Technical-Guide)**
 
 ---
 
@@ -60,6 +61,7 @@
 *   [Science of Email Experimentation](The-science-of-email-marketing-experimentation)
 
 ### 🛠 Tech & Guides
+*   [Claude Code Architecture (Full)](The-Claude-Code-Architecture-and-Ecosystem-Exhaustive-Technical-Guide)
 *   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
 *   [Text-to-SQL RAG Patterns](Architectural-Patterns-and-Tooling-for-Metadata-Driven-Text-to-SQL-RAG-Systems.md)
 *   [Streamlit Chatbot Guide](Building-Streamlit-Chatbot-with-Copilot.md)
