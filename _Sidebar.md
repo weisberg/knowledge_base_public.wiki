@@ -38,6 +38,9 @@
 *   [Marketing for Growth](Youtube-Rory-Sutherland-on-why-marketing-is-the-answer-to-economic-growth.md)
 *   [This Is Marketing](This-Is-Marketing.md)
 
+### 🧘 Psychology & Mental Health
+*   [50 Ways to Untwist Your Thinking](50-Ways-to-Untwist-Your-Thinking.md)
+
 ### 🛠 Tech & Guides
 *   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
 *   [Prompt Engineering Guide](Google---Prompt-Engineering-Guide.pdf.md)
