@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="500" viewBox="0 0 850 500">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="2" dy="2" result="offsetblur"/>
+      <feFlood flood-color="rgba(0,0,0,0.1)"/>
+      <feComposite in2="offsetblur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto" fill="#003366">
+      <polygon points="0 0, 10 3.5, 0 7" />
+    </marker>
+  </defs>
+
+  <style>
+    .title { font-family: 'Georgia', serif; font-size: 28px; font-weight: normal; fill: #003366; text-anchor: middle; }
+    .subtitle { font-family: 'Arial', sans-serif; font-size: 16px; fill: #666666; text-anchor: middle; font-style: italic; }
+    .pillar-title { font-family: 'Arial', sans-serif; font-size: 18px; font-weight: bold; fill: #003366; text-anchor: middle; }
+    .pillar-text { font-family: 'Arial', sans-serif; font-size: 14px; fill: #444444; }
+    .pillar-subtext { font-family: 'Arial', sans-serif; font-size: 13px; fill: #666666; font-style: italic; text-anchor: middle; }
+    .core-concept { font-family: 'Georgia', serif; font-size: 24px; font-weight: bold; fill: #FFFFFF; text-anchor: middle; }
+    .foundation-text { font-family: 'Arial', sans-serif; font-size: 15px; font-weight: bold; fill: #555555; text-anchor: middle; }
+  </style>
+
+  <!-- Background -->
+  <rect width="850" height="500" fill="#F9F9F9"/>
+
+  <!-- Title -->
+  <text x="425" y="50" class="title">The Scalable Intimacy Model</text>
+  <text x="425" y="75" class="subtitle">A Generative AI Framework for Premium Brands</text>
+
+  <!-- Pillars -->
+  <!-- Pillar 1 -->
+  <g transform="translate(30, 120)">
+    <rect width="240" height="200" fill="#FFFFFF" stroke="#DDDDDD" stroke-width="1" rx="5" ry="5" filter="url(#shadow)"/>
+    <text x="120" y="30" class="pillar-title">1. Anticipatory Insight</text>
+    <line x1="15" y1="45" x2="225" y2="45" stroke="#006699" stroke-width="2"/>
+    <text x="15" y="70" class="pillar-text">• Real-Time Trend Synthesis</text>
+    <text x="15" y="95" class="pillar-text">• Dynamic Competitive Intelligence</text>
+    <text x="15" y="120" class="pillar-text">• Deep Sentiment Decoding</text>
+    <text x="15" y="145" class="pillar-text">• Predictive Demand Sensing</text>
+    <text x="120" y="180" class="pillar-subtext">(The Democratization of Intuition)</text>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(305, 120)">
+    <rect width="240" height="200" fill="#FFFFFF" stroke="#DDDDDD" stroke-width="1" rx="5" ry="5" filter="url(#shadow)"/>
+    <text x="120" y="30" class="pillar-title">2. Accelerated Innovation</text>
+    <line x1="15" y1="45" x2="225" y2="45" stroke="#006699" stroke-width="2"/>
+    <text x="15" y="70" class="pillar-text">• Digital Craftsmanship (AI Design)</text>
+    <text x="15" y="95" class="pillar-text">• Rapid Virtual Prototyping</text>
+    <text x="15" y="120" class="pillar-text">• AI-Augmented R&amp;D</text>
+    <text x="15" y="145" class="pillar-text">• Optimized Channel Content</text>
+    <text x="120" y="180" class="pillar-subtext">(The Rise of Digital Craftsmanship)</text>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(580, 120)">
+    <rect width="240" height="200" fill="#FFFFFF" stroke="#DDDDDD" stroke-width="1" rx="5" ry="5" filter="url(#shadow)"/>
+    <text x="120" y="30" class="pillar-title">3. Elevated Engagement</text>
+    <line x1="15" y1="45" x2="225" y2="45" stroke="#006699" stroke-width="2"/>
+    <text x="15" y="70" class="pillar-text">• Hyper-Personalization at Scale</text>
+    <text x="15" y="95" class="pillar-text">• The Digital Concierge</text>
+    <text x="15" y="120" class="pillar-text">• Proactive Anticipation of Needs</text>
+    <text x="15" y="145" class="pillar-text">• Augmented Human Service</text>
+    <text x="120" y="180" class="pillar-subtext">(The Segment of One, for Millions)</text>
+  </g>
+
+  <!-- Core Concept (Central Output) -->
+  <g transform="translate(225, 370)">
+    <rect width="400" height="60" fill="#003366" rx="5" ry="5" filter="url(#shadow)"/>
+    <text x="200" y="38" class="core-concept">SCALABLE INTIMACY</text>
+  </g>
+
+  <!-- Arrows pointing to Core Concept -->
+  <!-- Arrow 1 (Curved path) -->
+  <path d="M 150 320 Q 170 350, 290 368" stroke="#003366" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <!-- Arrow 2 (Straight down) -->
+  <line x1="425" y1="320" x2="425" y2="360" stroke="#003366" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <!-- Arrow 3 (Curved path) -->
+  <path d="M 700 320 Q 680 350, 560 368" stroke="#003366" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+
+
+  <!-- Foundation -->
+  <rect x="30" y="450" width="790" height="35" fill="#EAEAEA"/>
+  <text x="425" y="472" class="foundation-text">Foundation: Authenticity, Data Integrity (Algorithmic Trust), and Human Oversight</text>
+</svg>
