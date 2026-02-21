@@ -50,6 +50,18 @@ As AI panic sets in, companies often gut budgets and buy vendor tools to "fix" i
 
 ---
 
+## Advanced Technical Deep Dive
+
+### [High-Fidelity Intent Specifications: The Technical Deep Dive](Vibe-Analytics-High-Fidelity-Intent-Specifications)
+
+An exhaustive, enterprise-grade framework for architecting AI-driven analytics in the agentic age. This technical companion to Principle 2 provides mathematical precision and governance frameworks for production deployment.
+
+**Core frameworks:** Tool-Shaped vs. Colleague-Shaped AI personas, Claims-Evidence-Failure Penalties tripartite system, Meaning/Value separation, Semantic Lexicon, Hitchcock's Visual Storytelling Rules, Dual-Format Operating System
+
+**Target audience:** Senior analytics architects, AI governance leads, technical implementation teams
+
+---
+
 ## Implementation and Future Vision
 
 ### [Implementation Roadmap for Marketing Analytics Teams](Vibe-Analytics-Implementation-Roadmap)
@@ -97,6 +109,7 @@ A vision for 2028 where autonomous AI systems manage themselves under high-level
 - **New to Vibe Analytics** → Read Principle 1 (Zero-Cost Data Pulls) and Principle 2 (Specification Over Execution)
 - **An analytics leader** → Jump to Principle 3 (Domain Translator) and Implementation Roadmap
 - **Planning AI adoption** → Review Principle 5 (Strategy Not Bought) and Risks & Mitigation
+- **Building production systems** → Study High-Fidelity Intent Specifications (Technical Deep Dive)
 - **Technically focused** → Dive into Principle 4 (Orchestration) and Future Vision
 
 ---

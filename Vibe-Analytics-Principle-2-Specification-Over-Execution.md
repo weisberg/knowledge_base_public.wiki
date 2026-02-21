@@ -14,6 +14,8 @@ This requires:
 2. **Anticipation**: Predicting failure modes and encoding fallback logic
 3. **Context**: Providing domain knowledge that prevents the AI from generating technically correct but business-nonsensical outputs
 
+> **Advanced practitioners:** For enterprise-grade specification frameworks including the Claims-Evidence-Failure Penalties tripartite system, Tool-Shaped vs. Colleague-Shaped AI personas, and production governance frameworks, see [High-Fidelity Intent Specifications: The Technical Deep Dive](Vibe-Analytics-High-Fidelity-Intent-Specifications).
+
 ---
 
 ## The Art of the Perfect Prompt

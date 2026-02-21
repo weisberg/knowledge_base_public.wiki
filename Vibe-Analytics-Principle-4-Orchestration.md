@@ -19,6 +19,45 @@ This model is fundamentally **serial** and constrained by the human's ability to
 
 ---
 
+## Understanding Agent Personas: Tool-Shaped vs. Colleague-Shaped
+
+Before orchestrating multi-agent workflows, you must understand that different AI agents have fundamentally different architectures and ideal use cases.
+
+### The CNC Machine vs. The Skilled Machinist
+
+**Tool-Shaped Agents (The CNC Machine):**
+- **Architecture:** Designed for autonomous, long-running execution
+- **Input requirements:** Highly precise, rigid, mathematically sound specifications upfront
+- **Behavior:** Executes blueprints with microscopic precision at massive scale
+- **Does NOT:** Question, brainstorm, or ask for clarification
+- **Examples:** OpenAI Codex, Cursor environment agents
+- **Best for:** Automating PySpark pipelines, building recurring SRM checks, generating standardized reports
+- **Critical vulnerability:** If specification is flawed, will faithfully execute flawed instructions at scale
+
+**Colleague-Shaped Agents (The Skilled Machinist):**
+- **Architecture:** Optimized for iterative discovery and dynamic dialogue
+- **Input requirements:** Directional goals with room for collaborative refinement
+- **Behavior:** Asks clarifying questions, adapts approach based on feedback
+- **Ideal for:** Navigating ambiguity, exploring hypotheses, diagnosing anomalies
+- **Examples:** Anthropic's Claude Code
+- **Best for:** Brainstorming experiment designs, interpreting unexpected results, formulating narratives
+- **When to use:** When you can't exhaustively define the final state upfront
+
+### The Intent Clarity Axis
+
+**The decision to use Tool-Shaped vs. Colleague-Shaped rests on Intent Clarity:**
+
+| Intent Clarity | Use This Agent Type | Execution Mode |
+|----------------|---------------------|----------------|
+| **High** (You know exactly what "right" looks like) | Tool-Shaped | Delegate & Verify |
+| **Low** (Success must be discovered through interaction) | Colleague-Shaped | Dialogue & Discover |
+
+**Critical orchestration principle:** In multi-agent workflows, you'll often use Colleague-Shaped agents for exploratory phases, then hand off refined specifications to Tool-Shaped agents for scaled execution.
+
+> **Deep dive:** For the complete framework including Intent Clarity Decision Matrix and Claims-Evidence-Failure Penalties system, see [High-Fidelity Intent Specifications](Vibe-Analytics-High-Fidelity-Intent-Specifications).
+
+---
+
 ## The Multi-Agent Paradigm
 
 We are moving toward **coordinated teams of AI agents** that autonomously collaborate on multi-step workflows without constant human oversight.
