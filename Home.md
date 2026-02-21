@@ -1,1 +1,98 @@
-Welcome to the knowledge_base_public wiki!
+# Welcome to the Knowledge Base Wiki
+
+This wiki is a curated collection of research, analysis, and strategic guides covering AI agents, competitive intelligence, premium branding, and behavioral science.
+
+---
+
+## 📂 Browse by Topic
+
+### 🤖 Agentic Systems & AI Agents
+*   [Agents Companion v2](Agents_Companion_v2-(3).pdf.md)
+*   [Agile AI Agent Coordination](Agile-AI-Agent-Coordination.md)
+*   [AI Agents in Work and Life (2025–2030) – A Decision-Ready Analysis](AI-Agents-in-Work-and-Life-(2025–2030)-–-A-Decision-Ready-Analysis.pdf.md)
+*   [Google's AI Agent Ecosystem](Google's-AI-Agent-Ecosystem.pdf.md)
+*   [Infographic: AI Agents vs. Agentic AI](Infographic:-AI-Agents-vs.-Agentic-AI.pdf.md)
+*   [McKinsey - What is an AI Agent](McKinsey---What-is-an-AI-Agent.pdf.md)
+*   [OpenAI - A Practical Guide to Building Agents](OpenAI---A-Practical-Guide-to-Building-Agents.pdf.md)
+*   [OpenAI Swarm: Comprehensive Guide](OpenAI-Swarm_-Comprehensive-Guide.md)
+*   [The Ascendance of Agentic AI](The-Ascendance-of-Agentic-AI.pdf.md)
+*   [The Architect's Handbook for AI Agent System Prompts](The-Architect's-Handbook-for-AI-Agent-System-Prompts-A-Definitive-XML-Based-Framework.md)
+*   [Why Agents are the Next Frontier of Generative AI](why-agents-are-the-next-frontier-of-generative-ai.pdf.md)
+
+### 🏢 AI in the Enterprise
+*   [AI-Enabled Hardware: Mapping the Path to the Next](AI-Enabled-Hardware_-Mapping-the-Path-to-the-Next.pdf.md)
+*   [Five Ways B2B Sales Leaders Can Win with Tech and AI](five-ways-b2b-sales-leaders-can-win-with-tech-and-ai_final.pdf.md)
+*   [OpenAI - AI in the Enterprise](OpenAI---AI-in-the-Enterprise.pdf.md)
+*   [OpenAI - Identifying and Scaling AI Use Cases](OpenAI---Identifying-and-Scaling-AI-Use-Cases.pdf.md)
+*   [The Case for Human-Centered AI](the-case-for-human-centered-ai_final.pdf.md)
+*   [The Human Side of Generative AI: Creating a Path to Productivity](the-human-side-of-generative-ai-creating-a-path-to-productivity.pdf.md)
+*   [Unlocking Profitable B2B Growth through Gen AI](unlocking-profitable-b2b-growth-through-gen-ai.pdf.md)
+
+### 📈 Competitive Intelligence & Market Strategy
+*   [42signals E-Commerce Intelligence Knowledge Base Synthesis](42signals-E-Commerce-Intelligence-Knowledge-Base-2024-2025-Synthesis.md)
+*   [Competitive Intelligence in U.S. E-Commerce: Amazon Focus](Competitive-Intelligence-in-U.S.-E-Commerce_-Amazon-Focus.pdf.md)
+*   [Competitive Intelligence in E-commerce and Amazon Arena](Competitive-Intelligence-in-the-E-commerce-and-Amazon-Arena_-Current-State-and-Future-Horizons.md)
+*   [Online Competitive Intelligence for Consumer Brands](Online-Competitive-Intelligence-for-Consumer-Brands.md)
+*   [Premium Consumer Brand Performance on Amazon (2025)](Premium-Consumer-Brand-Performance-on-Amazon-(U.S.-Market,-2025).md)
+*   [Retail Media Overview](Retail_media.md)
+
+### 🧠 Marketing & Behavioral Science
+*   [Rory Sutherland's Psycho-Logic Alchemy of Value and Perception](Rory-Sutherland's-Psycho-Logic-Alchemy-of-Value-and-Preception.md)
+*   [Rory Sutherland Anecdotes 01](rory_sutherland_anecdotes_01.md)
+*   [Rory Sutherland Anecdotes 02](rory_sutherland_anecdotes_02.md)
+*   [Rory Sutherland Anecdotes 03](rory_sutherland_anecdotes_03.md)
+*   [Rory Sutherland Anecdotes 04](rory_sutherland_anecdotes_04.md)
+*   [Youtube: Rory Sutherland on Why Marketing is the Answer to Growth](Youtube-Rory-Sutherland-on-why-marketing-is-the-answer-to-economic-growth.md)
+*   [This Is Marketing (Seth Godin Summary)](This-Is-Marketing.md)
+
+### 🛠 Tech Guides & Best Practices
+*   [Anthropic - Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
+*   [Google - Prompt Engineering Guide](Google---Prompt-Engineering-Guide.pdf.md)
+*   [LangGraph and LangChain in Python (May 2025)](LangGraph-and-LangChain-in-Python-(May-2025-Edition).pdf.md)
+*   [Notion for Advanced Users](Notion-for-Advanced-Users_-Mastering-New-Features,-AI,-and-Monetization-in-2024-2025.md)
+*   [Web Technology Overview](Web-Technology-Overview.md)
+*   [Setting Up a Docker Server (Gemini)](Setting-Up-a-Docker-Server-(Gemini).md)
+
+### 🏦 Finance & Vanguard Strategy
+*   [Strategic Market Audit: Vanguard 529 College Savings Plan](The-Vanguard-529-College-Savings-Plan-(Nevada)-A-Strategic-Market-Audit-and-Revitalization-Roadmap.md)
+*   [In-Depth Analysis and Strategic Recommendations for VG529](In-Depth-Analysis-and-Strategic-Recommendations-for-The-Vanguard-529-College-Savings-Plan.md)
+*   [Pro Analysis of VG529 Plan](Pro-Analysis-of-VG529-Plan.md)
+
+---
+
+## 👤 Browse by Author / Source
+
+### Rory Sutherland
+*   [Psycho-Logic Alchemy of Value and Perception](Rory-Sutherland's-Psycho-Logic-Alchemy-of-Value-and-Preception.md)
+*   [Anecdotes 01-04](rory_sutherland_anecdotes_01.md)
+*   [Marketing for Economic Growth](Youtube-Rory-Sutherland-on-why-marketing-is-the-answer-to-economic-growth.md)
+
+### McKinsey & Company
+*   [What is an AI Agent?](McKinsey---What-is-an-AI-Agent.pdf.md)
+*   [The AI-Augmented McKinsey Mind](The-AI-Augmented-McKinsey-Mind-Re-architecting-Strategic-Problem-Solving-with-LLMs-and-Agentic-Systems.md)
+*   [Report Writing Process Analysis](McKinsey-Report-Writing-Process-Analysis_.md)
+
+### OpenAI
+*   [A Practical Guide to Building Agents](OpenAI---A-Practical-Guide-to-Building-Agents.pdf.md)
+*   [AI in the Enterprise](OpenAI---AI-in-the-Enterprise.pdf.md)
+*   [Identifying and Scaling AI Use Cases](OpenAI---Identifying-and-Scaling-AI-Use-Cases.pdf.md)
+*   [OpenAI Swarm Guide](OpenAI-Swarm_-Comprehensive-Guide.md)
+
+### Google
+*   [Google's AI Agent Ecosystem](Google's-AI-Agent-Ecosystem.pdf.md)
+*   [Prompt Engineering Guide](Google---Prompt-Engineering-Guide.pdf.md)
+
+### Anthropic
+*   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
+
+### Seth Godin
+*   [This Is Marketing](This-Is-Marketing.md)
+
+### Nate Silver
+*   [The Signal and the Noise](The-Signal-and-the-Noise---Nate-Silver.md)
+
+### Jim Collins
+*   [Good to Great](Good-to-Great.md)
+
+---
+*Generated by Gemini CLI*
