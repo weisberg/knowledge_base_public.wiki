@@ -1,4 +1,5 @@
 # The science of email marketing experimentation
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/3d588b8a-bc54-435d-9f76-5f9affffa5b5" />
 
 Email marketing experimentation demands distinct methodological rigor compared to web A/B testing. The one-shot nature of email sends, delayed conversions spanning days or weeks, and measurement challenges like Apple Mail Privacy Protection require specialized statistical frameworks. This treatise provides analytically sophisticated practitioners with comprehensive guidance—from foundational experimental design through advanced causal inference techniques—for conducting rigorous email experiments that yield actionable insights.
 
