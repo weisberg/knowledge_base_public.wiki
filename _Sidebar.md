@@ -57,6 +57,7 @@
 *   [50 Ways to Untwist Your Thinking](50-Ways-to-Untwist-Your-Thinking.md)
 
 ### 📊 Marketing Analytics
+*   [Vibe Analytics](Vibe-Analytics)
 *   [Email Attribution Innovations](Email-Marketing-Holdout-Attribution-Innovations.md)
 *   [Science of Email Experimentation](The-science-of-email-marketing-experimentation)
 

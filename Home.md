@@ -95,6 +95,7 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 *   [Retail Media Overview](Retail_media.md)
 
 ### 📊 Marketing Analytics & Data Science
+*   [Vibe Analytics: The Future of Data-Driven Decision Making](Vibe-Analytics)
 *   [Email Marketing Holdout Attribution Innovations](Email-Marketing-Holdout-Attribution-Innovations.md)
 
 ### 🧠 Marketing & Behavioral Science
