@@ -3,6 +3,7 @@
 ---
 
 ### ⭐ Featured
+*   [Experimentation Notebook](Experimentation-Notebook)
 *   [Anthropic Engineering KB](Anthropic-Engineering-Knowledge-Base)
 
 ---
@@ -71,11 +72,6 @@
 *   [McKinsey Mind](McKinsey-AI-Articles/The-AI-Augmented-McKinsey-Mind-Re-architecting-Strategic-Problem-Solving-with-LLMs-and-Agentic-Systems.md)
 *   [Report Writing](McKinsey-AI-Articles/McKinsey-Report-Writing-Process-Analysis_.md)
 *   [Economic Potential](McKinsey-AI-Articles/the-economic-potential-of-generative-ai-the-next-productivity-frontier.pdf.md)
-
-### 🧪 Experimentation Notebook
-
-* [Experimentation Notebook](Experimentation-Notebook.md)
-
 
 ---
 *Sorted by Topic*

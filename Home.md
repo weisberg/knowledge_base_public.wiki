@@ -4,7 +4,23 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ---
 
-## ⭐ Featured Resource
+## ⭐ Featured Resources
+
+### [Experimentation Notebook: The Definitive Knowledge Base for Modern Experimentation](Experimentation-Notebook)
+
+**A comprehensive, 25-lecture knowledge base on experimentation methodology, statistical techniques, and organizational implementation.** This collection synthesizes academic research, industry best practices, and real-world case studies from Netflix, Airbnb, Spotify, Microsoft, Amazon, and Vanguard. Each lecture provides rigorous statistical foundations and practical implementation guidance for analytics professionals, data scientists, and business stakeholders.
+
+**Key topics covered:**
+- Statistical foundations: Sequential testing, CUPED/CUPAC, power analysis, variance reduction
+- Email experimentation in the privacy era: Apple MPP, incrementality measurement, fatigue analysis
+- Advanced methods: CATE analysis, multi-armed bandits, causal inference
+- Organizational excellence: Operating models, governance, stakeholder communication
+- Regulated experimentation: Model Risk Management (SR 11-7), Fair Lending, Conduct Risk
+- Future directions: AI-powered design, privacy-preserving techniques, continuous optimization
+
+**67 detailed documents** covering statistical methods, organizational frameworks, regulatory compliance, and industry best practices.
+
+---
 
 ### [Anthropic Engineering Knowledge Base: The Definitive Reference for AI-Powered Analytics Teams](Anthropic-Engineering-Knowledge-Base)
 
@@ -98,11 +114,6 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 *   [The Economic Potential of Generative AI](McKinsey-AI-Articles/the-economic-potential-of-generative-ai-the-next-productivity-frontier.pdf.md)
 
 ---
-
-### 🧪 Experimentation Notebook
-
-* [Experimentation Notebook](Experimentation-Notebook.md)
-
 
 ## 👤 Browse by Author / Source
 
