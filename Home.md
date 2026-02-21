@@ -4,6 +4,26 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 
 ---
 
+## ⭐ Featured Resource
+
+### [Anthropic Engineering Knowledge Base: The Definitive Reference for AI-Powered Analytics Teams](Anthropic-Engineering-Knowledge-Base)
+
+**The most comprehensive synthesis of Anthropic's engineering blog and research publications.** This definitive reference covers 14+ articles spanning December 2024 through January 2026, plus official documentation on prompt engineering, evaluations, and deployment. Essential reading for data analysts and teams building AI-focused analytics workflows.
+
+**Key topics covered:**
+- Context Engineering & Prompt Design
+- Agentic Systems & Architecture Patterns
+- Tool Use, MCP & Advanced Orchestration
+- Agent Skills & the SKILL.md Pattern
+- Multi-Agent Systems & Research Architecture
+- The Claude Agent SDK & Claude Code
+- Evaluation Frameworks & Benchmarking
+- Safety, Alignment & Interpretability Engineering
+- Inference, Deployment & Cost Optimization
+- Practical Templates, Prompt Examples & Code Snippets
+
+---
+
 ## 📂 Browse by Topic
 
 ### 🤖 Agentic Systems & AI Agents
@@ -108,6 +128,7 @@ This wiki is a curated collection of research, analysis, and strategic guides co
 *   [Prompt Engineering Guide](Google---Prompt-Engineering-Guide.pdf.md)
 
 ### Anthropic
+*   [⭐ Anthropic Engineering Knowledge Base: The Definitive Reference](Anthropic-Engineering-Knowledge-Base)
 *   [Claude Code Best Practices](Anthropic---Claude-Code-Best-Practices.pdf.md)
 *   [How We Built Our Multi-Agent Research System](Anthropic---How-We-Built-Our-Multi-Agent-Research-System.md)
 

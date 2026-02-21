@@ -2,6 +2,11 @@
 
 ---
 
+### ⭐ Featured
+*   [Anthropic Engineering KB](Anthropic-Engineering-Knowledge-Base)
+
+---
+
 ### 🤖 Agentic Systems
 *   [Agents Companion v2](Agents_Companion_v2-(3).pdf.md)
 *   [Agile Coordination](Agile-AI-Agent-Coordination.md)
