@@ -17,6 +17,33 @@ This knowledge base is organized into **five thematic groups** that represent th
 
 ---
 
+## ⭐ Highlights: Start Here
+
+### Essential Foundations
+- **[21. From Holdouts to Experimentation](21.-From-Holdouts-to-Experimentation)** - The complete roadmap for building an experimentation program from scratch. Start here if you're new to experimentation or leading organizational transformation.
+- **[02. When Is an Experiment Done?](02.-When-Is-an-Experiment-Done)** - Moving beyond arbitrary p-values and 95% confidence thresholds to sophisticated decision frameworks. Elite company implementations from Spotify, Netflix, Airbnb.
+- **[14. Building an Experimentation Operating Model](14.-Building-an-Experimentation-Operating-Model)** - Organizational design for scaled experimentation: governance, CoE models, platform selection, stakeholder alignment.
+
+### Advanced Statistical Methods
+- **[06. Variance Reduction: CUPED, CUPAC, and Beyond](06.-Variance-Reduction-Techniques-CUPED-CUPAC-and-Beyond)** - Reduce sample size requirements by 30-50% with Microsoft and Netflix's advanced techniques.
+- **[11. From ATE to CATE](11.-From-ATE-to-CATE-Extracting-Value-from-Flat-Experiments)** - Extract value from "failed" experiments using heterogeneous treatment effects and causal forests.
+- **[05. Sequential Testing Methods](05.-Sequential-Testing-Methods-in-Business-Experiments)** - Rigorous frameworks for early stopping without inflating false positives.
+
+### Email & Marketing Specialization
+- **[08. Email Experimentation in the Post-Apple MPP Era](08.-Email-Experimentation-in-the-Post-Apple-Mail-Privacy-Era)** - Adapting to Apple's Mail Privacy Protection and the death of open rates.
+- **[09. Measuring Incrementality](09.-Measuring-Incrementality-in-Email-Marketing)** - Gold standard holdout designs for measuring true incremental value.
+
+### Critical Organizational Topics
+- **[03. The Role of Null Results](03.-The-Role-of-Null-Results)** - Why 70-90% of experiments "fail" at elite companies and how to build a learning culture.
+- **[25. Debunking the 30-Day Myth](25.-Debunking-the-30-Day-Myth)** - Data-driven experiment duration decisions and the 4-quadrant decision matrix.
+- **[23. Early Experiment Signals](23.-Early-Experiment-Signals)** - What you can and cannot learn in the first 48 hours.
+
+### For Regulated Industries
+- **[01. Experimentation in Regulated Finance](01.-Experimentation-in-Regulated-Finance)** - Model Risk Management (SR 11-7), Fair Lending (ECOA), Conduct Risk frameworks for financial services.
+- **[18. Legal and Compliance Considerations](18.-Legal-and-Compliance-Considerations-in-Marketing-Experiments)** - Navigating GDPR, CCPA, TCPA, and sector-specific regulations.
+
+---
+
 ## Group 1: Foundations & Statistical Methods
 
 ### [01. Experimentation in Regulated Finance](01.-Experimentation-in-Regulated-Finance)
