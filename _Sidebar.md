@@ -3,7 +3,7 @@
 ---
 
 ### ⭐ Featured
-*   [Project Experiment](Experimentation-Notebook)
+*   [Project Experiment](Project-Experiment)
 *   [Anthropic Engineering KB](Anthropic-Engineering-Knowledge-Base)
 
 ---
