@@ -50,15 +50,21 @@ As AI panic sets in, companies often gut budgets and buy vendor tools to "fix" i
 
 ---
 
-## Advanced Technical Deep Dive
+## High-Fidelity Intent Specifications (HFIS)
 
-### [High-Fidelity Intent Specifications: The Technical Deep Dive](Vibe-Analytics-High-Fidelity-Intent-Specifications)
+### [HFIS Technical Deep Dive: Architecture and Governance](Vibe-Analytics-High-Fidelity-Intent-Specifications)
 
-An exhaustive, enterprise-grade framework for architecting AI-driven analytics in the agentic age. This technical companion to Principle 2 provides mathematical precision and governance frameworks for production deployment.
+The theoretical foundation for enterprise-grade specification engineering. Covers Tool-Shaped vs. Colleague-Shaped AI personas, the tripartite definition of correctness (Claims, Evidence, Failure Penalties), stakeholder psychology (HiPPO effect), Meaning/Value separation, and governance frameworks (Semantic Lexicon, Hitchcock's Visual Storytelling Rules, Dual-Format Operating System).
 
-**Core frameworks:** Tool-Shaped vs. Colleague-Shaped AI personas, Claims-Evidence-Failure Penalties tripartite system, Meaning/Value separation, Semantic Lexicon, Hitchcock's Visual Storytelling Rules, Dual-Format Operating System
+**Target audience:** Senior analytics architects, AI governance leads
 
-**Target audience:** Senior analytics architects, AI governance leads, technical implementation teams
+---
+
+### [HFIS Practical Guide: Templates and Implementation](Vibe-Analytics-HFIS-Practical-Guide)
+
+The operational companion — actionable templates for the six most common marketing analytics work products: A/B test specs, dashboard specs, project scoping documents, data pipeline specs, statistical analysis plans, and marketing mix modeling specs. Includes the five core HFIS principles, the eight-component HFIS anatomy, three-tier boundary system, team implementation playbook, and financial services regulatory considerations.
+
+**Target audience:** Analytics practitioners, team leads, anyone writing specifications today
 
 ---
 
@@ -109,7 +115,8 @@ A vision for 2028 where autonomous AI systems manage themselves under high-level
 - **New to Vibe Analytics** → Read Principle 1 (Zero-Cost Data Pulls) and Principle 2 (Specification Over Execution)
 - **An analytics leader** → Jump to Principle 3 (Domain Translator) and Implementation Roadmap
 - **Planning AI adoption** → Review Principle 5 (Strategy Not Bought) and Risks & Mitigation
-- **Building production systems** → Study High-Fidelity Intent Specifications (Technical Deep Dive)
+- **Writing specifications today** → Start with the HFIS Practical Guide (templates and implementation)
+- **Building production systems** → Study the HFIS Technical Deep Dive (architecture and governance)
 - **Technically focused** → Dive into Principle 4 (Orchestration) and Future Vision
 
 ---

@@ -17,6 +17,8 @@ This technical deep dive explores the rigorous engineering discipline required t
 - Meaning vs. Value separation
 - Governance frameworks (Semantic Lexicon, Visual Storytelling Rules, Dual-Format Operating System)
 
+> **Looking for ready-to-use templates?** See the [HFIS Practical Guide](Vibe-Analytics-HFIS-Practical-Guide) for actionable templates covering A/B tests, dashboards, data pipelines, statistical analysis plans, and more — plus team implementation playbook.
+
 ---
 
 ## 1. The Great Divergence: Understanding AI Personas
@@ -798,6 +800,7 @@ Human (strategic approval)
 
 ## Further Reading
 
+- [HFIS Practical Guide](Vibe-Analytics-HFIS-Practical-Guide) - Ready-to-use templates and team implementation playbook
 - [Principle 2: Specification Over Execution](Vibe-Analytics-Principle-2-Specification-Over-Execution) - Core specification concepts
 - [Principle 3: The Domain Translator](Vibe-Analytics-Principle-3-Domain-Translator) - Domain expertise requirements
 - [Principle 4: Orchestration](Vibe-Analytics-Principle-4-Orchestration) - Multi-agent coordination
