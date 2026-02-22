@@ -69,11 +69,29 @@ Furthermore, deep architectural analysis of the Claude ecosystem reveals a highl
 
 #### Tool Availability by Client Environment
 
+Reverse-engineering of the platform reveals a highly fragmented tool availability landscape. Claude operates with at least **28 distinct internal tools** across its various clients, with each environment offering different capabilities and integration mechanisms.
+
 | Client Environment | Tool Availability Architecture | Hidden Tool Capabilities |
 |-------------------|-------------------------------|-------------------------|
 | Browser (claude.ai) | 21 always-loaded tools; lacks dynamic discovery | Most restricted environment; no deferred loading |
 | Desktop App (macOS/Windows) | Base tools + tool_search meta-tool | Can dynamically discover 32 MCP integration tools (Filesystem, Chrome) |
 | Mobile App (iOS/Android) | Base tools + tool_search meta-tool | Richest built-in architecture; dynamically loads 11 consumer tools (alarms, timers, calendar, location) |
+
+#### Loading Mechanisms and Extension Architecture
+
+The Claude Code platform provides multiple mechanisms for extending agent capabilities, each with distinct characteristics for loading instructions, sharing, and team distribution:
+
+| Mechanism | Invocation Method | Sharing Model | Namespacing | Best For | Capability Rating |
+|-----------|------------------|---------------|-------------|----------|------------------|
+| **Always-On Instructions** | Automatic (system prompt) | Manual copy/paste | None | Personal persistent preferences | ⭐⭐ |
+| **File-based Instructions** | Automatic (CLAUDE.md, AGENTS.md) | Git-committed project files | None | Project-specific conventions | ⭐⭐⭐ |
+| **Prompts** | Manual invocation | Copy/paste or share via URL | None | Ad-hoc queries and one-off tasks | ⭐⭐ |
+| **Custom Agents** | Manual selection | Agent definition files | Per-agent | Specialized personas (security reviewer, etc.) | ⭐⭐⭐⭐ |
+| **Skills** | Automatic (context-driven) | SKILL.md files or plugin bundles | Plugin-namespaced | Context-aware expertise injection | ⭐⭐⭐⭐⭐ |
+| **Hooks** | Event-triggered | hooks.json configuration | None | CI/CD integration, quality gates | ⭐⭐⭐⭐ |
+| **MCP Servers** | Dynamic tool discovery | .mcp.json configuration | Tool-namespaced | External data sources, APIs | ⭐⭐⭐⭐ |
+
+The **Skills** mechanism represents the highest-rated approach for context-aware capability extension, automatically loading specialized instructions when the agent detects relevant task patterns without requiring manual invocation.
 
 Expert practitioners can also leverage direct prompt commands to manually manipulate the model's persistent state. By explicitly instructing the model to "Add to memory: [fact]", "Show me my memory edits", or "Remove memory edit number 3", users can directly curate the contextual baseline the agent uses across sessions, bypassing the automatic context management algorithms.
 
@@ -108,6 +126,262 @@ The CLI exposes numerous operational flags that dictate the execution environmen
 - Fork existing sessions using `--fork-session` to test divergent implementation paths without corrupting the original state
 - Use `--from-pr` to automatically ingest the context of a specific GitHub Pull Request
 - Support headless queries and disable session persistence via `--no-session-persistence` flag, crucial for integrating Claude into automated CI/CD pipelines where disk state must remain pristine
+- Load plugins during development using `--plugin-dir ./my-plugin` to test extensions without formal installation
+
+### Plugin Architecture and Distribution
+
+The Plugin system represents the most sophisticated mechanism for packaging and distributing reusable Claude Code extensions. While standalone configurations (stored in `.claude/` directories) work well for project-specific customizations, **Plugins** provide a formalized packaging structure designed for team distribution, versioning, and marketplace publication.
+
+#### Plugins vs. Standalone Configuration
+
+| Approach | Skill Invocation | Namespacing | Best For |
+|----------|-----------------|-------------|----------|
+| **Standalone** (`.claude/` directory) | `/hello` (short names) | Flat, global namespace | Personal workflows, project-specific customizations, quick experiments |
+| **Plugins** (directories with `.claude-plugin/plugin.json`) | `/plugin-name:hello` | Namespaced to prevent conflicts | Sharing with teammates, distributing to community, versioned releases, reusable across projects |
+
+The fundamental architectural difference is that standalone configurations are immediate and simple—just drop a `SKILL.md` file into `.claude/skills/`—while plugins require a formal manifest structure but enable professional distribution channels, preventing naming conflicts when multiple teams contribute extensions to the same organization.
+
+#### Plugin Component Architecture
+
+A plugin can contain any combination of the following components, all bundled within a single distributable directory:
+
+| Component Type | Directory Location | Purpose | Example Use Case |
+|----------------|-------------------|---------|------------------|
+| **Commands** | `commands/` | Custom slash commands (`.md` files) | `/summarize` for document synthesis |
+| **Agents** | `agents/` | Specialized agent personas | Security reviewer agent with restricted tools |
+| **Skills** | `skills/` | Context-aware expertise modules | SQL query optimization skill |
+| **Hooks** | `hooks/hooks.json` | Event handlers for lifecycle events | Auto-format code after Write tool use |
+| **MCP Servers** | `.mcp.json` | External tool integrations | Snowflake data warehouse connection |
+| **LSP Servers** | `.lsp.json` | Language Server Protocol integrations | Go language intelligence (gopls) |
+| **Default Settings** | `settings.json` | Plugin-specific configuration defaults | Activate a specific agent by default |
+
+#### Plugin Directory Structure
+
+The canonical plugin structure follows a strict convention to prevent loading errors:
+
+```
+my-plugin/
+├── .claude-plugin/
+│   └── plugin.json          # Manifest (REQUIRED)
+├── commands/                 # Slash commands
+│   └── summarize.md
+├── agents/                   # Custom agent definitions
+│   └── security-reviewer.md
+├── skills/                   # Agent Skills
+│   └── sql-queries/
+│       ├── SKILL.md
+│       ├── scripts/
+│       ├── references/
+│       └── assets/
+├── hooks/
+│   └── hooks.json           # Event handlers
+├── .mcp.json                # MCP server configurations
+├── .lsp.json                # LSP server configurations
+└── settings.json            # Default settings (e.g., activate agent)
+```
+
+**Critical architectural requirement**: All component directories (`commands/`, `agents/`, `skills/`, `hooks/`) **must be at the plugin root level**, not inside `.claude-plugin/`. The `.claude-plugin/` directory contains **only** the `plugin.json` manifest. Violating this structure will cause silent loading failures.
+
+#### Plugin Manifest Schema
+
+The `plugin.json` manifest defines the plugin's identity and metadata:
+
+```json
+{
+  "name": "data-analyst",
+  "description": "Write SQL, explore datasets, and generate insights faster",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anthropic"
+  },
+  "homepage": "https://github.com/anthropics/claude-data-analyst",
+  "repository": "https://github.com/anthropics/claude-data-analyst",
+  "license": "Apache-2.0"
+}
+```
+
+| Field | Required | Constraints | Purpose |
+|-------|----------|------------|---------|
+| `name` | Yes | Unique identifier; becomes skill namespace prefix | Skills are invoked as `/data-analyst:analyze` |
+| `description` | Yes | Max 1024 characters | Shown in plugin manager and marketplace listings |
+| `version` | Yes | Semantic versioning (e.g., `1.2.3`) | Enables update detection and dependency management |
+| `author` | No | Object with `name` field | Attribution and credibility signaling |
+| `homepage` | No | URL | Documentation or project landing page |
+| `repository` | No | URL | Source code location for transparency/contributions |
+| `license` | No | String | Legal terms (e.g., MIT, Apache-2.0, Proprietary) |
+
+#### Plugin Testing and Development Workflow
+
+During development, plugins are loaded locally using the `--plugin-dir` flag rather than formal installation:
+
+```bash
+# Single plugin
+claude --plugin-dir ./my-plugin
+
+# Multiple plugins simultaneously
+claude --plugin-dir ./plugin-one --plugin-dir ./plugin-two
+```
+
+This bypasses the plugin registry and marketplace installation process, allowing rapid iteration. After modifying plugin files, restart Claude Code to reload the updated definitions. Test plugin components systematically:
+- Try skills: `/plugin-name:skill-name` (verify namespacing works)
+- Check agents: Run `/agents` to confirm custom agents appear
+- Trigger hooks: Execute tool calls that should fire registered hooks
+
+#### Plugin Distribution via Marketplaces
+
+Once a plugin is production-ready, it can be distributed through **plugin marketplaces**. Marketplaces are Git repositories or HTTP endpoints that expose a registry of available plugins. Users install plugins from a marketplace using:
+
+```bash
+# Install from official Anthropic marketplace
+claude plugins add anthropics/data
+
+# Install from custom organization marketplace
+claude plugins add myorg/custom-analytics
+```
+
+The marketplace infrastructure handles version management, dependency resolution, and automatic updates. Organizations can create private marketplaces to distribute proprietary internal tools without exposing them to the public registry. See the [official Plugin Marketplaces documentation](https://code.claude.com/docs/en/plugin-marketplaces) for creating and hosting custom registries.
+
+#### Converting Standalone Configurations to Plugins
+
+For teams that have accumulated skills and hooks in `.claude/` directories, migrating to a plugin enables version control and team distribution:
+
+**Migration steps:**
+1. Create plugin structure: `mkdir -p my-plugin/.claude-plugin`
+2. Create manifest: Write `my-plugin/.claude-plugin/plugin.json` with name, description, and version
+3. Copy existing files: `cp -r .claude/skills my-plugin/`
+4. Migrate hooks: Copy the `hooks` object from `settings.json` to `my-plugin/hooks/hooks.json`
+5. Test locally: `claude --plugin-dir ./my-plugin`
+6. Distribute: Publish to a marketplace or share the directory via Git
+
+After migration, skill invocations change from `/hello` (flat namespace) to `/my-plugin:hello` (namespaced), preventing conflicts with other plugins that might also define a "hello" skill.
+
+### Skills Specification and Progressive Disclosure
+
+**Skills** are the highest-rated extension mechanism in Claude Code because they are **model-invoked**—Claude automatically activates them based on task context without requiring manual invocation. This section details the technical specification for authoring Skills that follow the Agent Skills open standard.
+
+#### SKILL.md Format Specification
+
+Every skill is a directory containing a `SKILL.md` file with YAML frontmatter followed by Markdown instructions:
+
+```markdown
+---
+name: sql-queries
+description: Write correct, performant SQL across all major data warehouse dialects (Snowflake, BigQuery, Databricks, PostgreSQL, etc.). Use when writing queries, optimizing slow SQL, translating between dialects, or building complex analytical queries with CTEs, window functions, or aggregations.
+license: Apache-2.0
+compatibility: Requires access to data warehouse MCP server
+metadata:
+  author: anthropic
+  version: "1.2"
+allowed-tools: Bash(psql:*) Bash(snowsql:*) Read
+---
+
+# SQL Queries Skill
+
+Write correct, performant, readable SQL across all major data warehouse dialects.
+
+## Dialect-Specific Reference
+[Detailed instructions...]
+```
+
+#### Frontmatter Field Constraints
+
+| Field | Required | Constraints | Purpose |
+|-------|----------|------------|---------|
+| `name` | Yes | 1-64 chars; lowercase alphanumeric + hyphens; must match directory name | Unique identifier |
+| `description` | Yes | 1-1024 chars; include what the skill does AND when to use it | Helps Claude identify relevant tasks |
+| `license` | No | String (license name or file reference) | Legal terms |
+| `compatibility` | No | 1-500 chars | Environment requirements (product, packages, network) |
+| `metadata` | No | Arbitrary key-value mapping | Custom properties for tooling |
+| `allowed-tools` | No | Space-delimited list of pre-approved tools | Experimental security restriction |
+
+**Naming rules:**
+- Must match parent directory name exactly
+- Only lowercase letters (a-z), numbers (0-9), and hyphens (-)
+- Cannot start or end with hyphen
+- No consecutive hyphens (`--`)
+
+Valid: `sql-queries`, `data-analysis`, `pdf-processing`
+Invalid: `SQL-Queries` (uppercase), `-pdf` (starts with hyphen), `pdf--processing` (consecutive hyphens)
+
+**Description best practices:**
+The `description` field determines when Claude activates the skill. Include:
+- **What**: Core functionality ("Extracts text and tables from PDF files")
+- **When**: Trigger keywords ("Use when working with PDF documents or when the user mentions PDFs, forms, or document extraction")
+
+Good: `"Write optimized SQL for your dialect. Use when writing queries, debugging slow SQL, or translating between Snowflake, BigQuery, PostgreSQL, Redshift, or Databricks."`
+
+Poor: `"Helps with databases."` (Too vague; lacks trigger keywords)
+
+#### Progressive Disclosure Pattern
+
+Skills should structure content to minimize initial context consumption:
+
+| Layer | Token Budget | Content Type | Loading Strategy |
+|-------|--------------|--------------|------------------|
+| **Metadata** | ~100 tokens | `name` + `description` frontmatter | Loaded at startup for ALL skills |
+| **Instructions** | < 5000 tokens (< 500 lines recommended) | SKILL.md body content | Loaded when skill is activated |
+| **Resources** | As needed | Files in `scripts/`, `references/`, `assets/` | Loaded on-demand via explicit references |
+
+To implement progressive disclosure:
+1. Keep SKILL.md body under 500 lines
+2. Move dialect-specific details to `references/snowflake.md`, `references/bigquery.md`
+3. Reference detailed docs: "See [Snowflake reference](references/snowflake.md) for JSON handling"
+4. Store lookup tables and templates in `assets/`
+5. Place executable scripts in `scripts/`
+
+#### Optional Skill Directories
+
+```
+my-skill/
+├── SKILL.md                 # Required
+├── scripts/                 # Optional: Executable code
+│   ├── extract.py
+│   └── validate.sh
+├── references/              # Optional: Detailed documentation
+│   ├── REFERENCE.md
+│   ├── postgres.md
+│   └── snowflake.md
+└── assets/                  # Optional: Static resources
+    ├── templates/
+    ├── diagrams/
+    └── lookup-tables/
+```
+
+**scripts/**: Contains executable code that agents can run. Scripts should be self-contained, include helpful error messages, and handle edge cases gracefully. Supported languages depend on agent implementation (commonly Python, Bash, JavaScript).
+
+**references/**: Additional documentation loaded on-demand. Examples:
+- `REFERENCE.md`: Comprehensive technical reference
+- `FORMS.md`: Form templates or structured data formats
+- Domain-specific files: `finance.md`, `legal.md`, `healthcare.md`
+
+**assets/**: Static resources like document templates, configuration files, diagrams, or data files (schemas, lookup tables).
+
+#### File References and Path Conventions
+
+When referencing files from SKILL.md, use relative paths from the skill root:
+
+```markdown
+See [the reference guide](references/REFERENCE.md) for details.
+
+Run the extraction script:
+scripts/extract.py
+```
+
+**Best practice**: Keep file references one level deep. Avoid deeply nested reference chains that force Claude to traverse multiple files to find necessary context.
+
+#### Validation
+
+Use the `skills-ref` reference library to validate skill structure:
+
+```bash
+skills-ref validate ./my-skill
+```
+
+This checks:
+- Frontmatter YAML is valid
+- All required fields are present
+- Field constraints are satisfied (name format, description length, etc.)
+- Directory name matches `name` field
 
 ### Model Context Protocol (MCP) Integration
 
@@ -128,6 +402,198 @@ In November 2025, Anthropic resolved this limitation by introducing **Programmat
 The API specification requires that tools explicitly opt-in to this behavior. Developers must modify their tool JSON schemas to include the `allowed_callers` array, specifically injecting the `["code_execution_20250825"]` version string. When the execution container encounters a tool invocation within the generated Python script, it pauses execution, sends a `tool_use` payload back to the host system with the `caller` field identified as the execution environment, receives the external API result, and continues running the script.
 
 The crucial architectural advantage is that the intermediate, highly voluminous data retrieved by the tools never enters the model's context window. Only the final, filtered aggregate data generated by the `print()` statements of the Python script is returned to the LLM. This architecture reduces context overhead by up to 98.7%, drastically lowers API costs, and significantly reduces end-to-end latency for complex analytical workflows.
+
+### Concrete Implementation Example: Data Analyst Plugin
+
+To illustrate production-grade plugin architecture, Anthropic maintains the **Data Analyst Sample Plugin** as a reference implementation. This plugin demonstrates how to structure a complex, multi-component extension for analytics workflows that integrate with data warehouses, business intelligence tools, and notebooks. The plugin is primarily designed for [Claude Cowork](https://claude.com/product/cowork) but also functions in Claude Code.
+
+#### Plugin Composition
+
+The Data Analyst plugin bundles **6 commands**, **6 skills**, and **MCP server configurations** into a single distributable package:
+
+| Component Type | Name | Functionality |
+|----------------|------|---------------|
+| **Command** | `/analyze` | Answer data questions—from quick lookups to full analyses |
+| **Command** | `/explore-data` | Profile and explore a dataset to understand its shape, quality, and patterns |
+| **Command** | `/write-query` | Write optimized SQL for your dialect with best practices |
+| **Command** | `/create-viz` | Create publication-quality visualizations with Python |
+| **Command** | `/build-dashboard` | Build interactive HTML dashboards with filters and charts |
+| **Command** | `/validate` | QA an analysis before sharing—methodology, accuracy, and bias checks |
+| **Skill** | `sql-queries` | SQL best practices across dialects, common patterns, and performance optimization |
+| **Skill** | `data-exploration` | Data profiling, quality assessment, and pattern discovery |
+| **Skill** | `data-visualization` | Chart selection, Python viz code patterns, and design principles |
+| **Skill** | `statistical-analysis` | Descriptive stats, trend analysis, outlier detection, and hypothesis testing |
+| **Skill** | `data-validation` | Pre-delivery QA, sanity checks, and documentation standards |
+| **Skill** | `interactive-dashboard-builder` | HTML/JS dashboard construction with Chart.js, filters, and styling |
+
+#### MCP Connector Framework: Tool-Agnostic Placeholders
+
+A critical architectural pattern demonstrated by this plugin is the **tool-agnostic connector framework**. Instead of hardcoding references to specific vendor tools (e.g., "Use Snowflake to query the data"), the plugin uses **placeholder syntax** that allows users to substitute any compatible MCP server:
+
+| Category | Placeholder Syntax | Included MCP Servers | Alternative Options |
+|----------|-------------------|---------------------|---------------------|
+| Data warehouse | `~~data warehouse` | Snowflake, Databricks, BigQuery | Redshift, PostgreSQL, MySQL |
+| Notebook | `~~notebook` | Hex | Jupyter, Deepnote, Observable |
+| Product analytics | `~~product analytics` | Amplitude | Mixpanel, Heap |
+| Project tracker | `~~project tracker` | Atlassian (Jira/Confluence) | Linear, Asana |
+
+This pattern is documented in a bundled `CONNECTORS.md` file:
+
+```markdown
+# Connectors
+
+## How tool references work
+
+Plugin files use `~~category` as a placeholder for whatever tool the user connects in that category. For example, `~~data warehouse` might mean Snowflake, BigQuery, or any other warehouse with an MCP server.
+
+Plugins are **tool-agnostic**—they describe workflows in terms of categories (data warehouse, notebook, product analytics) rather than specific products.
+```
+
+The plugin ships with a `.mcp.json` configuration file pre-configured with server URLs:
+
+```json
+{
+  "mcpServers": {
+    "snowflake": {
+      "type": "http",
+      "url": ""
+    },
+    "bigquery": {
+      "type": "http",
+      "url": "https://bigquery.googleapis.com/mcp"
+    },
+    "hex": {
+      "type": "http",
+      "url": "https://app.hex.tech/mcp"
+    },
+    "amplitude": {
+      "type": "http",
+      "url": "https://mcp.amplitude.com/mcp"
+    }
+  }
+}
+```
+
+Users fill in missing URLs and authentication tokens post-installation, enabling the plugin to work with their specific data stack without modification.
+
+#### Example Workflow: Ad-Hoc Analysis
+
+This workflow demonstrates the seamless integration of commands, skills, and MCP servers:
+
+```
+User: /analyze What was our monthly revenue trend for the past 12 months,
+      broken down by product line?
+
+Claude: [Activates sql-queries skill]
+        → [Writes optimized SQL query for detected data warehouse dialect]
+        → [Executes query against ~~data warehouse MCP server]
+        → [Activates data-visualization skill]
+        → [Generates trend chart using Python/matplotlib]
+        → [Activates statistical-analysis skill]
+        → [Identifies key patterns: "Product line A grew 23% YoY while B was flat"]
+        → [Activates data-validation skill]
+        → [Validates results with sanity checks: "Total matches ledger within 0.2%"]
+
+Output: Interactive HTML chart + summary insights + validation report
+```
+
+The entire workflow is orchestrated automatically through context-driven skill activation—the user never manually selects which skills to invoke.
+
+#### SQL Dialect Reference: Concrete Implementation
+
+The `sql-queries` skill demonstrates the depth of technical content appropriate for a production skill. It includes complete dialect-specific references for:
+
+**PostgreSQL** (including Aurora, RDS, Supabase, Neon):
+- Date/time functions: `DATE_TRUNC('month', created_at)`, `EXTRACT(YEAR FROM created_at)`
+- String functions: `ILIKE '%pattern%'`, `REGEXP_REPLACE(str, pattern, replacement)`
+- Arrays and JSON: `data->>'key'`, `ARRAY_AGG(column)`
+- Performance tips: Use `EXPLAIN ANALYZE`, create indexes, use `EXISTS` over `IN`
+
+**Snowflake**:
+- Semi-structured data: `data:customer:name::STRING`, `LATERAL FLATTEN(input => array_col)`
+- Performance tips: Use clustering keys, filter on clustering columns for partition pruning, use `RESULT_SCAN(LAST_QUERY_ID())` to avoid re-running expensive queries
+
+**BigQuery**:
+- Date arithmetic: `DATE_ADD(date_column, INTERVAL 7 DAY)`, `TIMESTAMP_DIFF(end_ts, start_ts, HOUR)`
+- Arrays and structs: `UNNEST(array_column)`, `struct_column.field_name`
+- Performance tips: Always filter on partition columns, use `APPROX_COUNT_DISTINCT()`, preview query cost with dry run
+
+**Redshift**, **Databricks SQL**: Similar comprehensive coverage with dialect-specific optimizations.
+
+#### Common SQL Patterns
+
+The skill also provides reusable patterns for common analytical tasks:
+
+**Window Functions**:
+```sql
+-- Ranking
+ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY created_at DESC)
+
+-- Running totals / moving averages
+SUM(revenue) OVER (ORDER BY date_col
+  ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) as running_total
+AVG(revenue) OVER (ORDER BY date_col
+  ROWS BETWEEN 6 PRECEDING AND CURRENT ROW) as moving_avg_7d
+```
+
+**Cohort Retention Analysis**:
+```sql
+WITH cohorts AS (
+    SELECT user_id, DATE_TRUNC('month', first_activity_date) as cohort_month
+    FROM users
+),
+activity AS (
+    SELECT user_id, DATE_TRUNC('month', activity_date) as activity_month
+    FROM user_activity
+)
+SELECT
+    c.cohort_month,
+    COUNT(DISTINCT c.user_id) as cohort_size,
+    COUNT(DISTINCT CASE
+        WHEN a.activity_month = c.cohort_month + INTERVAL '1 month' THEN a.user_id
+    END) as month_1,
+    COUNT(DISTINCT CASE
+        WHEN a.activity_month = c.cohort_month + INTERVAL '3 months' THEN a.user_id
+    END) as month_3
+FROM cohorts c
+LEFT JOIN activity a ON c.user_id = a.user_id
+GROUP BY c.cohort_month
+ORDER BY c.cohort_month;
+```
+
+**Funnel Analysis**, **Deduplication**, and **CTEs for Readability** are also fully documented with production-ready examples.
+
+#### Statistical Analysis Skill: Rigorous Methodology
+
+The `statistical-analysis` skill demonstrates how to encode rigorous analytical methodology into a skill:
+
+**Descriptive Statistics Guidance**:
+- **When to use mean vs. median**: "Symmetric distribution, no outliers → Mean. Skewed distribution → Median. Always report both for business metrics—if they diverge significantly, the data is skewed and the mean alone is misleading."
+- **Percentiles for business context**: Report p1, p5, p25, p50, p75, p90, p95, p99 with narrative: "The median session duration is 4.2 minutes, but the top 10% of users spend over 22 minutes per session, pulling the mean up to 7.8 minutes."
+
+**Outlier Detection Methods**:
+- Z-score method (for normally distributed data): `outliers = df[abs(z_scores) > 3]`
+- IQR method (robust to non-normal distributions): `outliers = df[(df['value'] < Q1 - 1.5*IQR) | (df['value'] > Q3 + 1.5*IQR)]`
+- **Handling guidance**: "Do NOT automatically remove outliers. Investigate: Is this a data error, a genuine extreme value, or a different population? Report what you did: 'We excluded 47 records (0.3%) with transaction amounts >$50K, which represent bulk enterprise orders analyzed separately.'"
+
+**Hypothesis Testing Framework**:
+- When to use t-test vs. Mann-Whitney U vs. Chi-squared
+- **Practical vs. statistical significance**: "A difference can be statistically significant but practically meaningless (common with large samples). Always report effect size, confidence interval, and business impact."
+- **Multiple comparisons problem**: "Testing 20 metrics at p=0.05 means ~1 will be falsely significant. Adjust for multiple comparisons with Bonferroni correction or report how many tests were run."
+- **Survivorship bias**: "You can only analyze entities that 'survived' to be in your dataset. Always ask: 'Who is missing from this dataset, and would their inclusion change the conclusion?'"
+
+This level of methodological rigor—encoded directly into the skill—ensures that Claude consistently applies best practices even when analysts lack formal statistical training.
+
+#### Architectural Takeaways
+
+The Data Analyst plugin demonstrates several production best practices:
+1. **Hierarchical skill organization**: Commands invoke skills; skills reference detailed documents in `references/`
+2. **Tool-agnostic design**: Use placeholder syntax (`~~category`) to enable vendor substitution without code changes
+3. **Progressive disclosure**: SKILL.md bodies stay under 500 lines; dialect-specific details moved to separate reference files
+4. **Comprehensive validation**: Pre-delivery QA is a first-class skill, not an afterthought
+5. **Bundled connectors**: Ship with `.mcp.json` pre-configured but allow user customization
+
+For teams building domain-specific plugins (legal, finance, healthcare), this architecture provides a proven template for structuring complex, production-grade extensions.
 
 ### Semantic Embeddings for Dynamic Tool Discovery
 
